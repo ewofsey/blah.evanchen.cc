@@ -206,14 +206,14 @@ it will often be easier to take it in two halves:
 There are words corresponding to each of these two halves.
 
 #defn[Linear independence and spanning][
-  Let $bf(v)_1$, ..., $bf(v)_n$ be elements of a vector space $V$.
+  Let $bf(v)_1$, ..., $bf(v)_k$ be elements of a vector space $V$.
 
   - They are called *spanning* if every $bf(v) in V$ can be written as
     a linear combination of the $bf(v)_i$.
 
   - They are called *linearly independent* if there
     is no nontrivial linear combination with value $bf(0)$.
-    (Observe that $bf(0) = 0 dot bf(v)_1 + 0 dot bf(v)_2 + dots.c + 0 dot bf(v)_n$
+    (Observe that $bf(0) = 0 dot bf(v)_1 + 0 dot bf(v)_2 + dots.c + 0 dot bf(v)_k$
     is always true --- the assertion is that there is no other
     way to express $bf(0)$ in this form.)
 ] <defn-lin-indp-span>
