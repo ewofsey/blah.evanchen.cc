@@ -74,6 +74,13 @@
 #pagebreak()
 
 #part[Phase III --- Systems of equations]
+#epigraph(attribution: [_The Grim Grotto_, Lemony Snicket])[
+  Of course, it is boring to read about boring things,
+  but it is better to read something that makes you yawn
+  with boredom than something that will make you weep uncontrollably,
+  pound your fists against the floor,
+  and leave tearstains all over your pillowcase, sheets, and boomerang collection.
+]
 #include "src/systems.typ"
 #pagebreak()
 
@@ -98,7 +105,12 @@
 #pagebreak()
 
 #part[Appendix]
+#epigraph(attribution: [_8_, 장원영 (IVE)])[
+  I left no crumbs.
+]
+
 #include "src/pfdot.typ"
 #pagebreak()
 
 #include "src/pfwedge.typ"
+#pagebreak()
