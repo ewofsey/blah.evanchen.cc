@@ -62,7 +62,7 @@ we will only use the "obvious" ones.
 
 === Example: $RR^n$
 
-Then when we move to define the specific vector space $RR^n$,
+This means that officially, when we move need to define the specific vector space $RR^n$,
 the addition and scaling operations are _defined_ as the obvious ones:
 $ vec(x_1, dots.v, x_n) + vec(y_1, dots.v, y_n) :=
   vec(x_1 + y_1, dots.v, x_n + y_n)

@@ -296,23 +296,27 @@ we get the same conclusion as in the earlier case.
 
 Alternatively, one can be more geometric:
 you can cut the little triangle in the bottom,
-formed by $bf(0)$, $bf(v)_1$ and $bf(v)_1+bf(v)_2$, and slide it upwards.
+formed by $bf(0)$, $bf(v)_1$ and $bf(v)_1+bf(v)_2$, and slide it upwards;
+compare @fig-wedge-distrib1 to @fig-wedge-distrib2.
 
-#todo[illustrate the sliding argument]
+#figure(
+  image("/figures/wedge-distrib2.svg", width: auto),
+  caption: [Another geometric way to see the areas move upwards as claimed.],
+) <fig-wedge-distrib2>
 
 #h4[Signed areas make all cases work out]
 Truthfully, we probably want to think a bit about cases because of the signed areas.
-For example, @fig-wedge-distrib2 shows another way to draw the picture.
+For example, @fig-wedge-distrib3 shows another way to draw the picture.
 Here, in the left half, the light blue area is considered positive,
 and the dark blue area is considered negative.
 (In contrast, @fig-wedge-distrib1 was chosen to have all positive areas.)
 So they still sum up to the (positive) green area on the right, and we're okay.
 
 #figure(
-  image("/figures/wedge-distrib2.svg", width: auto),
+  image("/figures/wedge-distrib3.svg", width: auto),
   caption: [The blue regions on the left still sum to the green one,
     so long as we are accounting for _signed_ areas.],
-) <fig-wedge-distrib2>
+) <fig-wedge-distrib3>
 
 == $star.filled$ The cross product is $Lam^2 RR^3$ in disguise
 
