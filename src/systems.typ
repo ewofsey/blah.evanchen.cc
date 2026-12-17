@@ -1,6 +1,6 @@
 #import "@local/evan:1.0.0":*
 
-= The easiest chapter: Gaussian elimination
+= The easiest chapter
 
 The most important thing to know about solving systems of equations is that
 _you probably already know how to do this_.
