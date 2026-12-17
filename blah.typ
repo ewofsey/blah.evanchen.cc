@@ -114,3 +114,6 @@
 
 #include "src/pfwedge.typ"
 #pagebreak()
+
+#include "src/structure.typ"
+#pagebreak()
