@@ -7,9 +7,9 @@
   report-style: true,
 )
 
-#todo[provide actual cover artwork rather than placeholder]
-
-#image("/media/lovevectors.png")
+#align(center)[
+  #image("/blah-cover-art.png", width: 80%)
+]
 
 #pagebreak()
 

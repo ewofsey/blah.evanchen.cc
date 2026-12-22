@@ -114,7 +114,7 @@ def main() -> None:
         "#show: css-grids",
         "",
         '#asset("style.css", read("style.css", encoding: none))',
-        '#asset("cover.png", read("../media/lovevectors.png", encoding: none))',
+        '#asset("cover.png", read("../blah-cover-art.png", encoding: none))',
         *(f'#asset("{img}", read("../{img}", encoding: none))' for img in images),
         *(
             f'#asset("fonts/{f.name}", read("fonts/{f.name}", encoding: none))'
