@@ -269,7 +269,7 @@ Here is a third way to think about linear independence that may be helpful:
   if and only if the following condition holds:
 
   For each $i=1,...,k$, $bf(v)_i$ cannot be
-  written as a linear combination of the other $n-1$ vectors.
+  written as a linear combination of the other $k-1$ vectors.
 ] <lem-lin-indp-iff-no-redundant>
 #exer[
   Prove @lem-lin-indp-iff-no-redundant.
