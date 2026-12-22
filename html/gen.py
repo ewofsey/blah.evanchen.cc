@@ -47,12 +47,17 @@ def main() -> None:
     toc_idx = next(i for i, l in enumerate(lines) if l.strip() == "#toc")
 
     # Front matter: keep imports/lets/show rule, drop page-layout-only content.
+    # Skipped calls may span several lines, so track bracket depth until they close.
     header = []
+    depth = 0
     for line in lines[:toc_idx]:
-        if (
-            line.startswith(("#rect(", "#image(", "#todo["))
-            or line.strip() == "#pagebreak()"
-        ):
+        if depth > 0 or line.startswith(("#rect(", "#image(", "#todo[", "#align(")):
+            depth += sum(line.count(c) for c in "([{") - sum(
+                line.count(c) for c in ")]}"
+            )
+            depth = max(depth, 0)
+            continue
+        if line.strip() == "#pagebreak()":
             continue
         header.append(line)
     header_src = "\n".join(header)
