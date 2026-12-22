@@ -523,6 +523,10 @@ Here's some practice with the plane $x+y+z=0$ from before:
     element of $V$ makes them not linearly independent.
 ]
 
+#exer[
+  Let $V$ be a vector space and suppose $bf(v)_1, ..., bf(v)_n$ are elements that span $V$. Prove that there exists a basis of $V$ with at most $n$ elements.
+]
+
 #exer[LADW 2.6][
   Suppose that $bf(v)_1$, $bf(v)_2$, and $bf(v)_3$ are three linearly independent vectors
   in a vector space $V$.
