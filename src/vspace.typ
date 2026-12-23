@@ -524,7 +524,8 @@ Here's some practice with the plane $x+y+z=0$ from before:
 ]
 
 #exer[
-  Let $V$ be a vector space and suppose $bf(v)_1, ..., bf(v)_n$ are elements that span $V$. Prove that some subset of ${bf(v)_1, ..., bf(v)_n}$ is a basis for $V$.
+  Let $V$ be a vector space and suppose $bf(v)_1, ..., bf(v)_n$ are elements that span $V$.
+  Prove that some subset of ${bf(v)_1, ..., bf(v)_n}$ is a basis for $V$.
 ]
 
 #exer[LADW 2.6][
