@@ -174,3 +174,7 @@ so we can actually write these more concretely.
   - Show that $QQ(sqrt(2))$ is a two-dimensional $QQ$-vector space.
   - Under the usual multiplication and division, is this a field?
 ]
+
+#exer[
+  Although $ZZ$ is not a field, we could still try to talk about "$ZZ$-vector spaces". For example, we could consider $ZZ$ as a one-dimensional "$ZZ$-vector space", just like how $RR$ is a one-dimensional $RR$-vector space. Give a counterexample to the second part of @thm-50-off-basis in this "$ZZ$-vector space".
+]
