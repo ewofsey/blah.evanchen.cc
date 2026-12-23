@@ -84,6 +84,8 @@ So spans and subspaces are two ways of expressing the same idea.
 
 Subspaces behave nicely with respect to bases.
 
+#todo[prove that a subspace of an n-dimensional vector space has dimension at most n, by taking a maximal spanning set (which must have at most n elements)]
+
 #thm[Basis completion][
   Let $V$ be an $n$-dimensional space.
   Let $V'$ be a $k$-dimensional subspace of $V$, with basis $bf(v)_1$, ..., $bf(v)_k$.
