@@ -196,11 +196,11 @@ in order to express $S compose T$,
 we just write the matrices for $S$ and $T$ next to each other, and call it a day.
 Here is the official shorthand rule:
 
-#defn[The shorthand $N M$][
+#defn[The shorthand $M N$][
   Suppose that
-  - $T : RR^n -> RR^m$ is a linear map, encoded as the matrix $M$;
-  - $S : RR^m -> RR^p$ is a linear map, encoded as the matrix $N$.
-  Then $N M$ is shorthand for the matrix corresponding to the composed map $S compose T$.
+  - $T : RR^n -> RR^m$ is a linear map, encoded as the matrix $N$;
+  - $S : RR^m -> RR^p$ is a linear map, encoded as the matrix $M$.
+  Then $M N$ is shorthand for the matrix corresponding to the composed map $S compose T$.
 ]
 
 This one really needs to be spelled out.
@@ -231,7 +231,7 @@ You have to pay attention to the following things:
 - The _codomain_ of $T$ must match the _domain_ of $S$ for $S compose T$ to make any sense.
   Translated, this means the number of _columns_ of $S$ must equal the number of _rows_ of $T$.
 - The order is a little bit unnatural: in $S compose T$, you apply the map $T$ on the right _first_.
-  Accordingly, in the matrix shorthand $N M$, the matrix $M$ is the first to be used.
+  Accordingly, in the matrix shorthand $M N$, the matrix $N$ is the first to be used.
 
 #todo[warning]
 
